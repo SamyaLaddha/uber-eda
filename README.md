@@ -21,7 +21,7 @@ Perform EDA on the Uber dataset that contains detailed ride-sharing data from Ub
 | Total Records | 150,000 |
 | Total Features | 21 |
 | Duplicates | 0 |
-| Source | [Kaggle - Uber Data Analytics](https://www.kaggle.com/datasets/brendan45774/archive) |
+| Source | [Kaggle - Uber Data Analytics](https://www.kaggle.com/datasets/nidhisharma25/uber-ride-bookings-ncr-2024) |
 
 **Key columns:** Date, Time, Booking ID, Booking Status, Customer ID, Vehicle Type, Pickup Location, Drop Location, Ride Distance, Booking Value, Payment Method, Driver Ratings, Customer Rating, Avg VTAT, Avg CTAT
 
@@ -146,5 +146,5 @@ Upload your kaggle.json to the Colab file browser to download the dataset automa
 
 ## Acknowledgements
 
-- [Uber Data Analytics Dashboard Dataset](https://www.kaggle.com/datasets/brendan45774/archive) on Kaggle
+- [Uber Data Analytics Dashboard Dataset](https://www.kaggle.com/datasets/nidhisharma25/uber-ride-bookings-ncr-2024) on Kaggle
 - [Seaborn](https://seaborn.pydata.org/) and [Matplotlib](https://matplotlib.org/) for visualizations
